@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path
+        name="tdlib_files"
+        path="tdlib/" />
+    <cache-path
+        name="thumbnails"
+        path="thumbnails/" />
+    <cache-path
+        name="shared_files"
+        path="shared/" />
+</paths>

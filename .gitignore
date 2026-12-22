@@ -1,0 +1,23 @@
+# Android / Gradle
+*.iml
+.gradle/
+**/build/
+local.properties
+.idea/
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Signing keys & secrets
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+
+# Generated Room schemas are safe to keep in VCS
+!app/schemas/
